@@ -1,0 +1,44 @@
+# Motivation
+
+
+Indoor plant businesses has been a market who have been growing steadily in the past years. People who grow plants in their homes with the intention to sell them later can make up to 15,000$ a year on a part time basis and up to 55,000$ a year on a full time basis. Which raises the question, how can create a system that can compensate for the difference between what a part-time and a full-time person can do? In that way, a person can gain up to 40,000$ using technology only. Which is why our project consists of an irrigation system that does not need human input at all. 
+
+
+***
+
+
+# Project Description
+
+This project will be designed for the STM32L4KC Nucleoboard, using embedded C. The project’s goal is to create an autonomous comprehensive small-scale greenhouse system monitoring the temperature, humidity, and light levels of the surrounding environment of the plant, as well as the moisture levels in the plant basin soil. 
+
+Using these readings and based on set thresholds and conditions, the microcontroller will be able to turn on or off the output devices of the system. The initial proposed conditions are as follows:
+
+Artificial lights should be turned on during the day if no sufficient light is read by the sensor. Otherwise during nighttime, they should be turned off.
+A DC fan should be turned on if the environment temperature passes a certain threshold. Upon reaching a proper temperature, the fan should be turned off.
+A dehumidifier system, which consists of either a fan which takes air from inside the environment to the outside acting as an exhaust fan to remove humidity, or a tube with water continuously passing through it. The dehumidifier system should be turned on when the environment passes a certain humidity level and turned off when it reaches the set threshold.
+The irrigation system should be turned on when the soil moisture levels are below a certain threshold and turned off again when they pass the threshold indicating a good enough moisture level. This is to ensure that the plant is constantly hydrated at the correct levels.
+
+
+***
+
+# Project Design
+
+https://drive.google.com/uc?export=download&id=1qwtARkTIHxk8qVp5xV7sIUSXNi1iruiZ
+
+
+
+
+***
+
+# Needed Components
+## Software components
+1. Keil uVision5
+2. STM32CubeMX
+
+## Hardware components
+1. STM32l432kc Nucleoboard
+2. DS3231 Temperature Sensor 
+3. 2 x 5V DC Fan Size 5×5 cm2
+4. Grow Light
+5. 12V Electric Solenoid Valve 180 Magnetic N/C Water Air Inlet Flow Switch ½
+6. Voltage regulator

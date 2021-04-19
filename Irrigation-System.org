@@ -1,4 +1,0 @@
-Motivation
-
-
-Indoor plant businesses has been a market who has been growing steadily in the past years. People who grow plants in their homes with the intention to sell them later can make up to 15,000$ a year on a part time basis and up to 55,000$ a year on a full time basis. Which raises the question, how can create a system that can compensate for the difference between what can a part-time and a full-time person can do? In that way, a person can gain up to 40,000$ using technology only. Which is why our project consists of an irrigation system that does not need human input at all. 
