@@ -23,8 +23,7 @@ The irrigation system should be turned on when the soil moisture levels are belo
 
 # Project Design
 
-https://drive.google.com/uc?export=download&id=1qwtARkTIHxk8qVp5xV7sIUSXNi1iruiZ
-
+![High-Level Design](https://drive.google.com/uc?export=download&id=1qwtARkTIHxk8qVp5xV7sIUSXNi1iruiZ)
 
 
 
