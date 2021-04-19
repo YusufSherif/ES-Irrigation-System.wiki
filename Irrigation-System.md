@@ -1,3 +1,8 @@
+# Authors
+
+* Youssef Nassef - 900171507
+* Youssef Hussein - 900170368
+
 # Motivation
 
 
