@@ -49,14 +49,20 @@ The irrigation system should be turned on when the soil moisture levels are belo
 5. 12V Electric Solenoid Valve 180 Magnetic N/C Water Air Inlet Flow Switch ½
 6. Voltage regulator
 
+***
+
 # Prototype implementation
 For our prototype, we decided to test our application initially on 1 plant only. We built a glass box to be our greenhouse. We placed a pot of mint inside it since we found that mint would be easier to grow quickly for the purposes of that demo. We have successfully setup the four sensors and four corresponding components that are able to take action based on the sensors outputs.  
+
+***
 
 # Challenges
 During the implementation of this prototype, we encountered some challenges such as:
 1. We could not find a grow light compatible with the microcontroller voltage, so we simulated the light with a normal LED.
 2. The water valve that controls the flow of the water works with 12V, which was very challenging to get it to work with our microcontroller. 
 3.Setting up an electrical system that close to a water source was a big challenge for which we needed to accomodate.
+
+***
 
 # Work to be done
 1. We need to create a mobile application for the user to be able to control their desired thresholds.
