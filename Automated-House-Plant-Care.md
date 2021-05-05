@@ -60,7 +60,7 @@ For our prototype, we decided to test our application initially on 1 plant only.
 During the implementation of this prototype, we encountered some challenges such as:
 1. We could not find a grow light compatible with the microcontroller voltage, so we simulated the light with a normal LED.
 2. The water valve that controls the flow of the water works with 12V, which was very challenging to get it to work with our microcontroller. 
-3.Setting up an electrical system that close to a water source was a big challenge for which we needed to accomodate.
+3. Setting up an electrical system that close to a water source was a big challenge for which we needed to accomodate.
 
 ***
 
