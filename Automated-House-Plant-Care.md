@@ -52,7 +52,9 @@ The irrigation system should be turned on when the soil moisture levels are belo
 ***
 
 # Prototype implementation
-For our prototype, we decided to test our application initially on 1 plant only. We built a glass box to be our greenhouse. We placed a pot of mint inside it since we found that mint would be easier to grow quickly for the purposes of that demo. We tried to setup the four sensors and the four corresponding components that are able to take action based on the sensors outputs.  
+For our prototype, we decided to test our application initially on 1 plant only. We built a glass box to be our greenhouse. We placed a pot of mint inside it since we found that mint would be easier to grow quickly for the purposes of that demo. We tried to setup the four sensors and the four corresponding components that are able to take action based on the sensors outputs.
+
+![Demo](https://drive.google.com/file/d/1c6dpbKFHuLaEZ2GiRBYzoMT_V65IvaU3/view?usp=sharing)  
 
 ***
 
