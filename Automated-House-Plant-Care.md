@@ -52,7 +52,7 @@ The irrigation system should be turned on when the soil moisture levels are belo
 ***
 
 # Prototype implementation
-For our prototype, we decided to test our application initially on 1 plant only. We built a glass box to be our greenhouse. We placed a pot of mint inside it since we found that mint would be easier to grow quickly for the purposes of that demo. We have successfully setup the four sensors and four corresponding components that are able to take action based on the sensors outputs.  
+For our prototype, we decided to test our application initially on 1 plant only. We built a glass box to be our greenhouse. We placed a pot of mint inside it since we found that mint would be easier to grow quickly for the purposes of that demo. We tried to setup the four sensors and the four corresponding components that are able to take action based on the sensors outputs.  
 
 ***
 
@@ -67,6 +67,7 @@ During the implementation of this prototype, we encountered some challenges such
 # Work to be done
 1. We need to create a mobile application for the user to be able to control their desired thresholds.
 2. We need to change the LED lights with actual grow lights.
-3. We also plan to test our application on different plants simultaneously to better simulate an actual greenhouse.
+3. We need to get the humidity sensor to work.
+4. We also plan to test our application on different plants simultaneously to better simulate an actual greenhouse.
 
 
