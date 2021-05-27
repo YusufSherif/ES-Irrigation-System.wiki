@@ -54,7 +54,7 @@ The irrigation system should be turned on when the soil moisture levels are belo
 # Step 1
 For our prototype, we decided to test our application initially on 1 plant only. We built a glass box to be our greenhouse. We placed a pot of mint inside it since we found that mint would be easier to grow quickly for the purposes of that demo. We tried to setup the four sensors and the four corresponding components that are able to take action based on the sensors outputs.
 
-![Demo](https://drive.google.com/file/d/1c6dpbKFHuLaEZ2GiRBYzoMT_V65IvaU3/preview)  
+![https://imgur.com/XZjfrmv](Demo) 
 
 ***
 
@@ -114,3 +114,17 @@ Since our application runs on a cooperative scheduler, there are 5 main tasks th
 2. Have a better UI that doesn't necessarily have to be hosted on a computer but on a mobile application
 3. Get the humidity sensor to work
 4. Install the circuit into an actual greenhouse. We couldn't do that because of wiring issues.
+
+***
+
+#References
+##Components Datasheet
+1. [12V Electric Solenoid Valve 180 Magnetic N/C Water Air Inlet Flow Switch 1/2](https://e-gizmo.net/oc/kits%20documents/ZE-4F180%2012v%20Water%20Solenoid%20Valve/ZE-4F180%2012V%20Water%20solenoid%20valve.pdf)
+2. [Relay Module 5Vdc – 30Amper – 1 Relay For Arduino & Microcontrollers](https://datasheetspdf.com/pdf/905202/Songle/SLA-12VDC-SL-A/1)
+3. [I2C module datasheet](https://learn-eu-central-1-prod-fleet01-xythos.learn.cloudflare.blackboardcdn.com/5f15839720bc3/1655806?X-Blackboard-Expiration=1622127600000&X-Blackboard-Signature=SVrtvJTzGLcMsSrUPxbG8Ai3ICfs5qTtovk1hx2Cw18%3D&X-Blackboard-Client-Id=300501&response-cache-control=private%2C%20max-age%3D21600&response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27DS3231%2520datasheet.pdf&response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20210527T090000Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Credential=AKIAZH6WM4PL5M5HI5WH%2F20210527%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Signature=7b2a90ff3eb1dd7e7836470541c29a745260c8a8e9865542899fbe142c1e1ad1)
+4. [SEN-13637 Soil Moisture Sensor](https://www.digikey.ca/htmldatasheets/production/2385824/0/0/1/sen-13637.html)
+5. [5V DC Fan](https://www.digchip.com/datasheets/parts/datasheet/4277/CFM-5010-03-10-pdf.php)
+##Other references
+[https://randomnerdtutorials.com/esp32-ds18b20-temperature-arduino-ide/](https://randomnerdtutorials.com/esp32-ds18b20-temperature-arduino-ide/)
+[https://learn.sunfounder.com/lesson-18-ds18b20-temperature-sensor/](https://learn.sunfounder.com/lesson-18-ds18b20-temperature-sensor/)
+[https://components101.com/modules/soil-moisture-sensor-module](https://components101.com/modules/soil-moisture-sensor-module)
