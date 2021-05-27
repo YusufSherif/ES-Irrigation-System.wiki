@@ -51,14 +51,14 @@ The irrigation system should be turned on when the soil moisture levels are belo
 
 ***
 
-# Prototype implementation
+# Step 1
 For our prototype, we decided to test our application initially on 1 plant only. We built a glass box to be our greenhouse. We placed a pot of mint inside it since we found that mint would be easier to grow quickly for the purposes of that demo. We tried to setup the four sensors and the four corresponding components that are able to take action based on the sensors outputs.
 
 ![Demo](https://drive.google.com/file/d/1c6dpbKFHuLaEZ2GiRBYzoMT_V65IvaU3/view?usp=sharing)  
 
 ***
 
-# Challenges
+# Step 1 Challenges
 During the implementation of this prototype, we encountered some challenges such as:
 1. We could not find a grow light compatible with the microcontroller voltage, so we simulated the light with a normal LED.
 2. The water valve that controls the flow of the water works with 12V, which was very challenging to get it to work with our microcontroller. 
@@ -66,10 +66,22 @@ During the implementation of this prototype, we encountered some challenges such
 
 ***
 
-# Work to be done
+# Work to be done for step 2
 1. We need to create a mobile application for the user to be able to control their desired thresholds.
 2. We need to change the LED lights with actual grow lights.
 3. We need to get the humidity sensor to work.
 4. We also plan to test our application on different plants simultaneously to better simulate an actual greenhouse.
 
 
+***
+
+# Final step
+
+For the final step, we have implemented a functional house plant care system that can easily monitor a plant's soil moisture, surrounding temperature, and light and take considerable action accordingly. In addition, to add more generality to our system, we have created a simple user interface so that users can check and change any thresholds they deem are important for the survival of a certain plant.
+
+## Application features
+1. Easy to use: All the user has to do is to put the boards into a greenhouse, put the soil moisture sensor in the plant's soil and configure their preferred thresholds using the app.
+2. The plant supports up to 6 different plants in the same greenhouse, all that has to change is the plugging of soil moisture sensors in the other plants.
+3. Our User Interface is very friendly and simple, it consists of a simple application that has buttons to increase/decrase different thresholds.
+4. Power consumption: our application runs on a MHz clock, which significantly decrases the power.
+5. Cost friendly: The whole system cost us less than 500 EGP, with the lightbulb and the Selenoid Valve/Water Pump accounting for 50% of that cost. 
