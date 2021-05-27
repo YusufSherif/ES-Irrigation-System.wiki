@@ -85,3 +85,32 @@ For the final step, we have implemented a functional house plant care system tha
 3. Our User Interface is very friendly and simple, it consists of a simple application that has buttons to increase/decrase different thresholds.
 4. Power consumption: our application runs on a MHz clock, which significantly decrases the power.
 5. Cost friendly: The whole system cost us less than 500 EGP, with the lightbulb and the Selenoid Valve/Water Pump accounting for 50% of that cost. 
+6. The system runs on a cooperative scheduler, which means that every task is guaranteed to run when they prioriy comes.
+
+## Attached files
+1. Muliplant.uvprojx: containing all files relating to the scheduler and sensor readings
+2. main.py: contains the UI application that can set different thresholds to different items
+
+## How is the system attached
+![System on Cube](https://drive.google.com/file/d/1Y2hzbOAN6fB573dLe5Hs1ko9tilr7RRP/view?usp=sharing)
+
+## Circuit Connections
+
+## Code Flow
+Since our application runs on a cooperative scheduler, there are 5 main tasks that take turns for the execution:
+* Temperature sensor: detects the environment's temperature every period of time.
+* Fan actuator: signals to the fan to work, based on the temperature sensor task output.
+* Soil Moisture sensor: detects the environmen's soil moisture every period of time.
+* Open/close valve: signals the opening or closing of the valve, if the moisture sensor sees that the moisture level is below a certain threshold, it signals to the valve to open so that water can pass through to the plant
+* Light sensor and lamp on/off: The last task in our system consists of a light sensor that calculates the amount of time the plant needs to be subjected to light. If that light is not avalaiable by then, then we open a lamp.
+
+## Challenges
+1. Humidity sensors (DHT11 and DHT12) were not working at all in our system, which is why we decided to replace these slots with soil moisture slots.
+2. We struggled with having too little memory on the microchip, but with effective debugging and code optimization we overcame that.
+3. Cross-language serial communication between a py program and an embedded C program was very challenging due to timing delays and timeouts.
+
+## Future work
+1. Have a better looking circui since our circuit has too many wires and isn't easy to understand.
+2. Have a better UI that doesn't necessarily have to be hosted on a computer but on a mobile application
+3. Get the humidity sensor to work
+4. Install the circuit into an actual greenhouse. We couldn't do that because of wiring issues.
