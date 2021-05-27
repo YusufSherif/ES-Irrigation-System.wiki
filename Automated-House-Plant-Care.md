@@ -106,6 +106,9 @@ Since our application runs on a cooperative scheduler, there are 5 main tasks th
 * Open/close valve: signals the opening or closing of the valve, if the moisture sensor sees that the moisture level is below a certain threshold, it signals to the valve to open so that water can pass through to the plant
 * Light sensor and lamp on/off: The last task in our system consists of a light sensor that calculates the amount of time the plant needs to be subjected to light. If that light is not avalaiable by then, then we open a lamp.
 
+## Demo Video
+[You can find the demo video here](https://drive.google.com/file/d/1DKM8BtjcQH1SyRfdNzKgPB4dT92R0yEq/view?usp=drivesdk)
+
 ## Challenges
 1. Humidity sensors (DHT11 and DHT12) were not working at all in our system, which is why we decided to replace these slots with soil moisture slots.
 2. We struggled with having too little memory on the microchip, but with effective debugging and code optimization we overcame that.
@@ -126,7 +129,11 @@ Since our application runs on a cooperative scheduler, there are 5 main tasks th
 3. [I2C module datasheet](https://learn-eu-central-1-prod-fleet01-xythos.learn.cloudflare.blackboardcdn.com/5f15839720bc3/1655806?X-Blackboard-Expiration=1622127600000&X-Blackboard-Signature=SVrtvJTzGLcMsSrUPxbG8Ai3ICfs5qTtovk1hx2Cw18%3D&X-Blackboard-Client-Id=300501&response-cache-control=private%2C%20max-age%3D21600&response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27DS3231%2520datasheet.pdf&response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20210527T090000Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Credential=AKIAZH6WM4PL5M5HI5WH%2F20210527%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Signature=7b2a90ff3eb1dd7e7836470541c29a745260c8a8e9865542899fbe142c1e1ad1)
 4. [SEN-13637 Soil Moisture Sensor](https://www.digikey.ca/htmldatasheets/production/2385824/0/0/1/sen-13637.html)
 5. [5V DC Fan](https://www.digchip.com/datasheets/parts/datasheet/4277/CFM-5010-03-10-pdf.php)
+
 ## Other References
+
 [https://randomnerdtutorials.com/esp32-ds18b20-temperature-arduino-ide/](https://randomnerdtutorials.com/esp32-ds18b20-temperature-arduino-ide/)
+
 [https://learn.sunfounder.com/lesson-18-ds18b20-temperature-sensor/](https://learn.sunfounder.com/lesson-18-ds18b20-temperature-sensor/)
+
 [https://components101.com/modules/soil-moisture-sensor-module](https://components101.com/modules/soil-moisture-sensor-module)
