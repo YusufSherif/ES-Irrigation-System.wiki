@@ -92,9 +92,11 @@ For the final step, we have implemented a functional house plant care system tha
 2. main.py: contains the UI application that can set different thresholds to different items
 
 ## How is the system attached
-![System on Cube](https://drive.google.com/file/d/1Y2hzbOAN6fB573dLe5Hs1ko9tilr7RRP/view?usp=sharing)
+![System on Cube](https://i.imgur.com/5XLp3Iv.jpg)
 
 ## Circuit Connections
+
+![Circuit](https://i.imgur.com/VVOuHqA.jpg)
 
 ## Code Flow
 Since our application runs on a cooperative scheduler, there are 5 main tasks that take turns for the execution:
